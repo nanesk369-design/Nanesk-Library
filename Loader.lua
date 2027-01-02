@@ -5,11 +5,11 @@ local BASE = "https://raw.githubusercontent.com/nanesk369-design/Nanesk-Library/
 local SupportedGames = {
 	[14451515684] = "petapeta.lua",             -- PETAPETA
 	[110280222997707] = "petapeta_nightmare.lua", -- PETAPETA: School of Nightmares (tùy chọn)
-	-- [PlaceId_The_Mimic] = "the_mimic.lua",
-	-- [PlaceId_underboards] = "underboards.lua",
-	-- [PlaceId_THRESHOLD] = "threshold.lua",
-	-- [PlaceId_Evade] = "evade.lua",
-	-- [PlaceId_King_Legacy] = "king_legacy.lua",
+	-- [6243699076] = "the_mimic.lua",
+	-- [0] = "underboards.lua",
+	-- [0] = "threshold.lua",
+	-- [9872472334 ] = "evade.lua",
+	-- [4520749081] = "king_legacy.lua",
 }
 
 local function notify(title, text, duration)
