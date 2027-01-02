@@ -3,13 +3,13 @@ local StarterGui = game:GetService("StarterGui")
 local BASE = "https://raw.githubusercontent.com/nanesk369-design/Nanesk-Library/main/games/"
 
 local SupportedGames = {
-	[14451515684] = "petapeta.lua",             -- PETAPETA
-	[110280222997707] = "petapeta_nightmare.lua", -- PETAPETA: School of Nightmares (tùy chọn)
-	-- [6243699076] = "the_mimic.lua",
+	[14451515684] = "petapeta.lua",               -- PETAPETA
+	[110280222997707] = "petapeta_nightmare.lua", -- PETAPETA: School of Nightmares
+	[6243699076] = "the_mimic.lua",               -- The Mimic
+	[9872472334] = "evade.lua",                   -- Evade
+	[4520749081] = "king_legacy.lua",             -- King Legacy
 	-- [0] = "underboards.lua",
 	-- [0] = "threshold.lua",
-	-- [9872472334 ] = "evade.lua",
-	-- [4520749081] = "king_legacy.lua",
 }
 
 local function notify(title, text, duration)
