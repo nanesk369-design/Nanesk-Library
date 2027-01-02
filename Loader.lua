@@ -3,8 +3,13 @@ local StarterGui = game:GetService("StarterGui")
 local BASE = "https://raw.githubusercontent.com/nanesk369-design/Nanesk-Library/main/games/"
 
 local SupportedGames = {
-	[1234567890] = "evidence.lua",    -- Thay bằng PlaceId thật của Evidence
-	[9876543210] = "blox_fruits.lua", -- Thay bằng PlaceId thật của Blox Fruits
+	[14451515684] = "petapeta.lua",             -- PETAPETA
+	[110280222997707] = "petapeta_nightmare.lua", -- PETAPETA: School of Nightmares (tùy chọn)
+	-- [PlaceId_The_Mimic] = "the_mimic.lua",
+	-- [PlaceId_underboards] = "underboards.lua",
+	-- [PlaceId_THRESHOLD] = "threshold.lua",
+	-- [PlaceId_Evade] = "evade.lua",
+	-- [PlaceId_King_Legacy] = "king_legacy.lua",
 }
 
 local function notify(title, text, duration)
